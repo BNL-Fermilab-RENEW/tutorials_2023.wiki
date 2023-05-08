@@ -1,29 +1,31 @@
 
 ## Languages
-* Python
+* [Python](https://www.python.org/)
 
-## UI for experiments
-
+## UI
 * [Jupyter Notebooks](https://jupyter.org/)
 * [Google Colab](https://colab.research.google.com/)
-* [Git Code Spaces](https://github.com/features/codespaces)
+
+## Virtual Environments 
+* [Venv](https://docs.python.org/3/library/venv.html) 
+* [Conda](https://anaconda.org/anaconda/conda)
+
+## Code management
+* [Git](https://git-scm.com/)
+* Github (You are here! :)) 
 
 ## Science software: 
 
 ### Deep Learning
-* Torch
-* Tensorflow
-* Scikit Learn 
+* [PyTorch](https://pytorch.org/)
+* [Tensorflow/Keras](https://keras.io/)
+* [Scikit Learn](https://scikit-learn.org/stable/index.html) 
 
 ### Data Wranglin' 
-* Pandas
-* Numpy
+* [Pandas](https://pandas.pydata.org/)
+* [Numpy](https://numpy.org/)
 
 ### Plotting
-* Matplotlib
-* Seaborn
-* Plotly
-
-## Code management
-* [Git](https://git-scm.com/)
-* Github
+* [Matplotlib](https://matplotlib.org/)
+* [Seaborn](https://seaborn.pydata.org/)
+* [Plotly](https://plotly.com/python/)
